@@ -1,41 +1,41 @@
 packages:
   - "apps/*"
 
+catalogMode: manual
+
+catalog:
+  "@types/compression": ^1.8.1
+  "@types/cookie-parser": ^1.4.10
+  "@types/cors": ^2.8.19
+  "@types/express": ^5.0.6
+  "@types/multer": ^2.3.0
+  "@types/node": ^26.6.12
+  "@types/request-ip": ^0.0.41
+  compression: ^1.8.2
+  cookie-parser: ^1.4.7
+  cors: ^2.8.6
+  cron: ^5.0.1
+  dotenv: ^18.0.10
+  envalid: ^9.0.0
+  express: ^5.3.0
+  express-rate-limit: ^8.7.6
+  jose: ^6.3.1
+  multer: ^2.5.0
+  pino: ^10.4.0
+  pino-http: ^11.0.0
+  pino-pretty: ^13.2.0
+  request-ip: ^3.3.0
+  sharp: ^0.35.6
+  tsdown: ^0.23.13
+  tsx: ^4.23.16
+  typescript: ^7.1.2
+  zod: ^4.6.7
+
 allowBuilds:
   esbuild: true
 
 minimumReleaseAgeExclude:
-  - "@img/sharp-darwin-arm64@0.35.5"
-  - "@img/sharp-darwin-x64@0.35.5"
-  - "@img/sharp-freebsd-wasm32@0.35.5"
-  - "@img/sharp-libvips-darwin-arm64@1.3.4"
-  - "@img/sharp-libvips-darwin-x64@1.3.4"
-  - "@img/sharp-libvips-linux-arm64@1.3.4"
-  - "@img/sharp-libvips-linux-arm@1.3.4"
-  - "@img/sharp-libvips-linux-ppc64@1.3.4"
-  - "@img/sharp-libvips-linux-riscv64@1.3.4"
-  - "@img/sharp-libvips-linux-s390x@1.3.4"
-  - "@img/sharp-libvips-linux-x64@1.3.4"
-  - "@img/sharp-libvips-linuxmusl-arm64@1.3.4"
-  - "@img/sharp-libvips-linuxmusl-x64@1.3.4"
-  - "@img/sharp-linux-arm64@0.35.5"
-  - "@img/sharp-linux-arm@0.35.5"
-  - "@img/sharp-linux-ppc64@0.35.5"
-  - "@img/sharp-linux-riscv64@0.35.5"
-  - "@img/sharp-linux-s390x@0.35.5"
-  - "@img/sharp-linux-x64@0.35.5"
-  - "@img/sharp-linuxmusl-arm64@0.35.5"
-  - "@img/sharp-linuxmusl-x64@0.35.5"
-  - "@img/sharp-wasm32@0.35.5"
-  - "@img/sharp-webcontainers-wasm32@0.35.5"
-  - "@img/sharp-win32-arm64@0.35.5"
-  - "@img/sharp-win32-ia32@0.35.5"
-  - "@img/sharp-win32-x64@0.35.5"
-  - "@turbo/darwin-64@2.11.5"
-  - "@turbo/darwin-arm64@2.11.5"
-  - "@turbo/linux-64@2.11.5"
-  - "@turbo/linux-arm64@2.11.5"
-  - "@turbo/windows-64@2.11.5"
-  - "@turbo/windows-arm64@2.11.5"
-  - sharp@0.35.5
-  - turbo@2.11.5
+  - "@img/sharp-*"
+  - "@turbo/*"
+  - "sharp"
+  - "turbo"
