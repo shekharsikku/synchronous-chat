@@ -8,9 +8,9 @@ const calculatePastDate = (daysAgo: number) => {
   return taskDate;
 };
 
-const jobs = new CronJob(
-  "0 0 0 * * *",
-  async () => {
+const jobs = CronJob.from({
+  cronTime: "0 0 0 * * *",
+  onTick: async () => {
     try {
       const currentDate = new Date();
       const profileSetupExpiry = calculatePastDate(30);
@@ -30,9 +30,7 @@ const jobs = new CronJob(
       logger.error({ err }, "Cron job failed!");
     }
   },
-  null,
-  false,
-  "Asia/Kolkata"
-);
+  timeZone: "Asia/Kolkata",
+});
 
 export default jobs;
