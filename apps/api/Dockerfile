@@ -12,7 +12,7 @@ FROM base AS pruner
 
 COPY . .
 
-RUN pnpm dlx turbo@2.11.13 prune --docker @repo/api @repo/web
+RUN pnpm dlx turbo@2.11.17 prune --docker @repo/api @repo/web
 
 # ---- Builder Stage ----
 FROM base AS builder
